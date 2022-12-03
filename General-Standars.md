@@ -1,5 +1,5 @@
 This section will describe the general standards used in the project
  
 ### Paging
-For the paging functionality, the system will use 2 parameters on the URL for paging. **page-number** and **page-size**. for those end-points used to search need to use paging to avoid getting too much data in a single process, and those parameters are required and have no default values. The **page-size** allows 50 as max-value.   
+For the paging functionality, the system will use 2 parameters on the URL for paging. **page-number** and **page-size**. for those end-points used to search need to use paging to avoid getting too much data in a single process, and those parameters are required and have no default values. The **page-size** allows 50 as max-value. When the parameters **page-number** and **page-size** are no present the system Will throw a missed paging parameter error with bad request as HTTP status.    
  
